@@ -1,3 +1,4 @@
+/* Bendras puslapio išdėstymas */
 * {
     box-sizing: border-box;
 }
@@ -7,11 +8,17 @@ body {
     height: 100vh;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
     font-family: Arial, sans-serif;
     color: #263d32;
 }
 
+/* Viršutinė antraštė */
 header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
     background: #355747;
     color: white;
     padding: 16px 24px;
@@ -22,6 +29,7 @@ h1 {
     font-size: 22px;
 }
 
+/* Šoninis meniu ir žemėlapis */
 main {
     display: flex;
     flex: 1;
@@ -47,10 +55,19 @@ label {
     cursor: pointer;
 }
 
+.layer-note {
+    display: block;
+    margin-left: 20px;
+    color: #637368;
+    font-size: 11px;
+}
+
 #map {
     flex: 1;
     min-width: 0;
 }
+
+/* Informacijos langas */
 #infoDialog {
     width: min(600px, 90vw);
     max-height: 85vh;
@@ -58,6 +75,12 @@ label {
     border: 0;
     border-radius: 12px;
     overflow-y: auto;
+    color: #263d32;
+}
+
+#infoDialog h2 {
+    font-size: 22px;
+    font-weight: bold;
 }
 
 #infoDialog h3 {
@@ -68,4 +91,47 @@ label {
 
 #infoDialog::backdrop {
     background: rgba(0, 0, 0, 0.45);
+}
+
+.dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+/* Teminių sluoksnių legenda */
+.map-legend summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.map-legend h3 {
+    font-size: 13px;
+    margin: 14px 0 5px;
+}
+
+.map-legend img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.map-legend p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.water-legend {
+    display: inline-block;
+    width: 20px;
+    height: 12px;
+    background: #73AEC8;
+    opacity: 0.85;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* Objektų informacinis langas */
+.maplibregl-popup-content {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
 }

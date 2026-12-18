@@ -5,106 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Gamtos ir rekreacijos žemėlapis</title>
+
+    <!-- Bibliotekos ir stiliai -->
     <link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+          href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
 
-      <dialog class="dialog" id="infoDialog"
-        aria-labelledby="infoDialogLabel">
+    <script type="module"
+            src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js">
+    </script>
 
-    <div class="dialog-header">
-        <h2 id="infoDialogLabel">
-            Apie žemėlapį
-        </h2>
-    </div>
-
-    <div class="dialog-body">
-
-        <h3>Paskirtis</h3>
-
-        <p>Interaktyvi Lietuvos gamtos ir rekreacijos
-        žemėlapių naršyklė, skirta gamtinėms teritorijoms
-        pažinti ir laisvalaikiui gamtoje planuoti.</p>
-
-        <h3>Foniniai žemėlapiai</h3>
-
-        <ul>
-            <li>Topografinis ir apžvalginis – vector.biip.lt</li>
-            <li>Gamtinis – OpenMap.lt</li>
-        </ul>
-
-        <h3>Teminiai sluoksniai ir duomenų šaltiniai</h3>
-
-        <ul>
-    <li>Rekreaciniai objektai – stovyklavietės, iškylų
-        vietos ir apžvalgos aikštelės (OpenStreetMap, Geofabrik).</li>
-    <li>Miškų takai – su miškų teritorijomis susiję
-        dviračių takai, pėsčiųjų takai ir takeliai
-        (OpenStreetMap, GRPK).</li>
-    <li>Miškų teritorijos – miškų plotai, suskirstyti
-        pagal jų dydį hektarais (GRPK).</li>
-    <li>Vandens telkiniai – upių, ežerų ir kitų
-        vandens telkinių plotai (GRPK, PMTiles).</li>
-</ul>
-
-        <h3>Autorių teisės</h3>
-
-        <p>© OpenStreetMap contributors (ODbL 1.0),
-        Geofabrik GmbH, Geoportal.lt, SSVA,
-        Registrų centras, Saugomų teritorijų valstybės
-        kadastras, OpenMapTiles, OpenMap.lt.</p>
-
-        <h3>Technologijos</h3>
-
-        <p>MapLibre GL JS, Bootstrap, PostgreSQL/PostGIS,
-        QGIS Server, Docker, WMS ir PMTiles.</p>
-
-        <h3>Autorė</h3>
-
-        <p>Monika Šapalaitė, 2026<br>
-        Vilniaus universitetas</p>
-
-    </div>
-
-    <div class="dialog-footer">
-        <button type="button" class="btn btn-secondary"
-                data-bs-dismiss="dialog">
-            Uždaryti
-        </button>
-    </div>
-</dialog>
-<script type="module"
-        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js">
-</script>
     <link rel="stylesheet"
           href="https://unpkg.com/maplibre-gl@^6.18.0/dist/maplibre-gl.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
-    <link rel="stylesheet"
-      href="https://unpkg.com/@maplibre/maplibre-gl-geocoder@1.5.0/dist/maplibre-gl-geocoder.css">
 
-<script src="https://unpkg.com/@maplibre/maplibre-gl-geocoder@1.5.0/dist/maplibre-gl-geocoder.min.js"></script>
+    <link rel="stylesheet"
+          href="https://unpkg.com/@maplibre/maplibre-gl-geocoder@1.5.0/dist/maplibre-gl-geocoder.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
+
+    <script src="https://unpkg.com/@maplibre/maplibre-gl-geocoder@1.5.0/dist/maplibre-gl-geocoder.min.js"></script>
 </head>
 
 <body class="d-flex flex-column vh-100 overflow-hidden">
-    <header class="d-flex align-items-center justify-content-between">
-    <h1>Gamtos ir rekreacijos žemėlapis</h1>
 
-    <button type="button" class="btn btn-outline-light"
-            data-bs-toggle="dialog"
-            data-bs-target="#infoDialog">
-        Apie žemėlapį
-    </button>
-</header>
+    <!-- Antraštė ir informacijos mygtukas -->
+    <header class="d-flex align-items-center justify-content-between">
+
+        <h1>Gamtos ir rekreacijos žemėlapis</h1>
+
+        <button type="button" class="btn btn-outline-light"
+                data-bs-toggle="dialog"
+                data-bs-target="#infoDialog">
+            Apie žemėlapį
+        </button>
+
+    </header>
 
     <main class="d-flex flex-grow-1 overflow-hidden">
-        
+
         <aside>
+
+            <!-- Foninių žemėlapių pasirinkimas -->
             <h2>Foninis žemėlapis</h2>
 
             <label>
                 <input type="radio" name="basemap"
-                       id="basemapTopo" value="topografinis" checked>
-                Topografinis
+                       id="basemapOverview" value="apzvalginis" checked>
+                Apžvalginis
             </label>
 
             <label>
@@ -115,36 +63,150 @@
 
             <label>
                 <input type="radio" name="basemap"
-                       id="basemapOverview" value="apzvalginis">
-                Apžvalginis
+                       id="basemapTopo" value="topografinis">
+                Topografinis
             </label>
+
             <hr>
 
-<h2>Teminiai sluoksniai</h2>
+            <!-- Teminių sluoksnių valdymas -->
+            <h2>Teminiai sluoksniai</h2>
 
-<label>
-    <input type="checkbox" id="wmsRekreacija">
-    Rekreaciniai objektai
-</label>
+            <label>
+                <input type="checkbox" id="wmsRekreacija"
+                       value="http://localhost/qgisserver/rekreaciniai_objektai?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetMap&amp;LAYERS=rekreaciniai_objektai&amp;STYLES=&amp;CRS=EPSG:3857&amp;BBOX={bbox-epsg-3857}&amp;WIDTH=256&amp;HEIGHT=256&amp;FORMAT=image/png&amp;TRANSPARENT=true">
+                Rekreaciniai objektai
+            </label>
 
-<label>
-    <input type="checkbox" id="wmsTakai">
-    Miškų takai
-</label>
+            <label>
+                <input type="checkbox" id="wmsTakai"
+                       value="http://localhost/qgisserver/taku_tinklas?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetMap&amp;LAYERS=taku_tinklas&amp;STYLES=&amp;CRS=EPSG:3857&amp;BBOX={bbox-epsg-3857}&amp;WIDTH=256&amp;HEIGHT=256&amp;FORMAT=image/png&amp;TRANSPARENT=true">
+                Takų tinklas
+                <small class="layer-note">Matomas priartinus</small>
+            </label>
 
+            <label>
+                <input type="checkbox" id="wmsMiskai"
+                       value="http://localhost/qgisserver/misku_teritorijos?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetMap&amp;LAYERS=misku_teritorijos&amp;STYLES=&amp;CRS=EPSG:3857&amp;BBOX={bbox-epsg-3857}&amp;WIDTH=256&amp;HEIGHT=256&amp;FORMAT=image/png&amp;TRANSPARENT=true">
+                Miškų teritorijos
+            </label>
+
+            <label>
+                <input type="checkbox" id="pmtilesVanduo">
+                Vandens telkiniai
+            </label>
+<hr>
+
+<!-- Teminių sluoksnių legenda -->
+<details class="map-legend">
+
+    <summary>Legenda</summary>
+
+    <h3>Rekreaciniai objektai</h3>
+
+    <img alt="Rekreacinių objektų legenda"
+         src="http://localhost/qgisserver/rekreaciniai_objektai?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYERS=rekreaciniai_objektai&amp;FORMAT=image/png&amp;TRANSPARENT=true&amp;LAYERTITLE=false">
+
+    <h3>Takų tinklas</h3>
+
+    <img alt="Takų tinklo legenda"
+         src="http://localhost/qgisserver/taku_tinklas?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYERS=taku_tinklas&amp;FORMAT=image/png&amp;TRANSPARENT=true&amp;LAYERTITLE=false">
+
+    <h3>Miškų teritorijos</h3>
+
+    <img alt="Miškų teritorijų legenda"
+         src="http://localhost/qgisserver/misku_teritorijos?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYERS=misku_teritorijos&amp;FORMAT=image/png&amp;TRANSPARENT=true&amp;LAYERTITLE=false">
+
+    <h3>Vandens telkiniai</h3>
+
+    <p>
+        <span class="water-legend"></span>
+        Vandens telkiniai
+    </p>
+
+</details>
+
+<hr>
+
+<!-- Objektų atributų peržiūra -->
 <label>
-    <input type="checkbox" id="wmsMiskai">
-    Miškų teritorijos
-</label>
-<label>
-    <input type="checkbox" id="pmtilesVanduo">
-    Vandens telkiniai
+    <input type="checkbox" id="identify">
+    Objektų informacija
+    <small class="layer-note">Įjungus spustelėkite objektą</small>
 </label>
         </aside>
 
         <div id="map"></div>
+
     </main>
 
+    <!-- Informacija apie žemėlapį -->
+    <dialog class="dialog" id="infoDialog"
+            aria-labelledby="infoDialogLabel">
+
+        <div class="dialog-header">
+            <h2 id="infoDialogLabel">Apie žemėlapį</h2>
+        </div>
+
+        <div class="dialog-body">
+
+            <h3>Paskirtis</h3>
+
+            <p>Interaktyvi Lietuvos gamtos ir rekreacijos žemėlapių
+                naršyklė, skirta gamtinėms teritorijoms pažinti ir
+                laisvalaikiui gamtoje planuoti.</p>
+
+            <h3>Foniniai žemėlapiai</h3>
+
+            <ul>
+                <li>Apžvalginis ir topografinis – vector.biip.lt.</li>
+                <li>Gamtinis – OpenMap.lt.</li>
+            </ul>
+
+            <h3>Teminiai sluoksniai ir duomenų šaltiniai</h3>
+
+            <ul>
+                <li>Rekreaciniai objektai – stovyklavietės, iškylavietės
+                    ir apžvalgos aikštelės (OpenStreetMap, Geofabrik).</li>
+
+                <li>Takų tinklas – dviračių takai, pėsčiųjų takai ir
+                    takeliai (OpenStreetMap, Geofabrik).</li>
+
+                <li>Miškų teritorijos – miškų plotai, suskirstyti
+                    pagal dydį hektarais (GRPK).</li>
+
+                <li>Vandens telkiniai – upių, ežerų ir kitų
+                    vandens telkinių plotai (GRPK, PMTiles).</li>
+            </ul>
+
+            <h3>Autorių teisės</h3>
+
+            <p>© OpenStreetMap contributors (ODbL 1.0), Geofabrik GmbH,
+                Geoportal.lt, SSVA, Registrų centras, Saugomų teritorijų
+                valstybės kadastras, OpenMapTiles, OpenMap.lt.</p>
+
+            <h3>Technologijos</h3>
+
+            <p>MapLibre GL JS, Bootstrap, PostgreSQL/PostGIS,
+                QGIS Server, Docker, WMS ir PMTiles.</p>
+
+            <h3>Autorė</h3>
+
+            <p>Monika Šapalaitė, 2026<br>
+                Vilniaus universitetas</p>
+
+        </div>
+
+        <div class="dialog-footer">
+            <button type="button" class="btn btn-secondary"
+                    data-bs-dismiss="dialog">
+                Uždaryti
+            </button>
+        </div>
+
+    </dialog>
+
     <script type="module" src="map.js"></script>
+
 </body>
 </html>

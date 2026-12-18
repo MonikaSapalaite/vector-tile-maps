@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis saveDateTime="2026-12-17T19:05:26" projectname="" version="3.44.8-Solothurn" saveUser="monik" saveUserFull="Monika Šapalaite">
+<qgis projectname="" saveUserFull="Monika Šapalaite" saveDateTime="2026-12-18T01:25:09" version="3.44.8-Solothurn" saveUser="monik">
   <homePath path=""/>
   <title></title>
   <transaction mode="Disabled"/>
@@ -30,12 +30,12 @@
       <geographicflag>false</geographicflag>
     </spatialrefsys>
   </verticalCrs>
-  <elevation-shading-renderer is-active="0" combined-method="0" edl-is-active="1" edl-distance="0.5" light-altitude="45" hillshading-is-active="0" edl-distance-unit="0" light-azimuth="315" edl-strength="1000" hillshading-is-multidirectional="0" hillshading-z-factor="1"/>
+  <elevation-shading-renderer hillshading-is-multidirectional="0" edl-is-active="1" edl-distance="0.5" edl-distance-unit="0" is-active="0" hillshading-is-active="0" combined-method="0" light-azimuth="315" hillshading-z-factor="1" edl-strength="1000" light-altitude="45"/>
   <layer-tree-group>
     <customproperties>
       <Option/>
     </customproperties>
-    <layer-tree-layer checked="Qt::Checked" name="rekreaciniai_objektai" id="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" patch_size="-1,-1" legend_split_behavior="0" expanded="1" source="service='qgis_server_docker' key='fid' srid=3346 type=Point checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;rekreaciniai_objektai&quot; (geom)" providerKey="postgres" legend_exp="">
+    <layer-tree-layer name="rekreaciniai_objektai" patch_size="-1,-1" legend_split_behavior="0" id="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" source="service='qgis_server_docker' key='fid' srid=3346 type=Point checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;rekreaciniai_objektai&quot; (geom)" providerKey="postgres" checked="Qt::Checked" expanded="1" legend_exp="">
       <customproperties>
         <Option/>
       </customproperties>
@@ -44,14 +44,48 @@
       <item>rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03</item>
     </custom-order>
   </layer-tree-group>
-  <snapping-settings maxScale="0" self-snapping="0" scaleDependencyMode="0" unit="1" minScale="0" mode="2" intersection-snapping="0" tolerance="12" type="1" enabled="0">
+  <snapping-settings enabled="0" minScale="0" mode="2" scaleDependencyMode="0" maxScale="0" intersection-snapping="0" tolerance="12" type="1" unit="1" self-snapping="0">
     <individual-layer-settings>
-      <layer-setting maxScale="0" id="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" minScale="0" tolerance="12" type="1" units="1" enabled="0"/>
+      <layer-setting enabled="0" minScale="0" id="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" maxScale="0" tolerance="12" type="1" units="1"/>
     </individual-layer-settings>
   </snapping-settings>
   <relations/>
   <polymorphicRelations/>
-  <mapcanvas annotationsVisible="1" name="theMapCanvas">
+  <mapcanvas name="theMapCanvas" annotationsVisible="1">
+    <units>meters</units>
+    <extent>
+      <xmin>405541.07739346654852852</xmin>
+      <ymin>6021168.0279229823499918</ymin>
+      <xmax>579091.84008877899032086</xmax>
+      <ymax>6281693.1734307948499918</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <destinationsrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["ETRS89-LTU [LKS94] / Lithuania TM",BASEGEOGCRS["ETRS89-LTU [LKS94]",DATUM["Lithuania 1994 (ETRS89)",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ANCHOREPOCH[2003.75]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4669]],CONVERSION["Lithuania 1994",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",24,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9998,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (X)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (Y)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Lithuania - onshore and offshore."],BBOX[53.89,19.02,56.45,26.82]],ID["EPSG",3346]]</wkt>
+        <proj4>+proj=tmerc +lat_0=0 +lon_0=24 +k=0.9998 +x_0=500000 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+        <srsid>1304</srsid>
+        <srid>3346</srid>
+        <authid>EPSG:3346</authid>
+        <description>ETRS89-LTU [LKS94] / Lithuania TM</description>
+        <projectionacronym>tmerc</projectionacronym>
+        <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </destinationsrs>
+    <rendermaptile>0</rendermaptile>
+    <expressionContextScope/>
+  </mapcanvas>
+  <projectModels/>
+  <legend updateDrawingOrder="true">
+    <legendlayer name="rekreaciniai_objektai" drawingOrder="-1" open="true" showFeatureCount="0" checked="Qt::Checked">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile layerid="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" visible="1" isInOverview="0"/>
+      </filegroup>
+    </legendlayer>
+  </legend>
+  <mapViewDocks/>
+  <mapcanvas name="mAreaCanvas" annotationsVisible="1">
     <units>meters</units>
     <extent>
       <xmin>364077.87376279640011489</xmin>
@@ -76,41 +110,7 @@
     <rendermaptile>0</rendermaptile>
     <expressionContextScope/>
   </mapcanvas>
-  <projectModels/>
-  <legend updateDrawingOrder="true">
-    <legendlayer drawingOrder="-1" checked="Qt::Checked" name="rekreaciniai_objektai" showFeatureCount="0" open="true">
-      <filegroup hidden="false" open="true">
-        <legendlayerfile visible="1" isInOverview="0" layerid="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03"/>
-      </filegroup>
-    </legendlayer>
-  </legend>
-  <mapViewDocks/>
-  <mapcanvas annotationsVisible="1" name="mAreaCanvas">
-    <units>degrees</units>
-    <extent>
-      <xmin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmin>
-      <ymin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymin>
-      <xmax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmax>
-      <ymax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymax>
-    </extent>
-    <rotation>0</rotation>
-    <destinationsrs>
-      <spatialrefsys nativeFormat="Wkt">
-        <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
-        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
-        <srsid>3452</srsid>
-        <srid>4326</srid>
-        <authid>EPSG:4326</authid>
-        <description>WGS 84</description>
-        <projectionacronym>longlat</projectionacronym>
-        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
-        <geographicflag>true</geographicflag>
-      </spatialrefsys>
-    </destinationsrs>
-    <rendermaptile>0</rendermaptile>
-    <expressionContextScope/>
-  </mapcanvas>
-  <main-annotation-layer maxScale="0" styleCategories="AllStyleCategories" refreshOnNotifyMessage="" minScale="1e+08" autoRefreshMode="Disabled" autoRefreshTime="0" legendPlaceholderImage="" refreshOnNotifyEnabled="0" type="annotation" hasScaleBasedVisibilityFlag="0">
+  <main-annotation-layer refreshOnNotifyMessage="" minScale="1e+08" refreshOnNotifyEnabled="0" legendPlaceholderImage="" maxScale="0" autoRefreshMode="Disabled" hasScaleBasedVisibilityFlag="0" type="annotation" styleCategories="AllStyleCategories" autoRefreshTime="0">
     <id>Annotations_e42fa4a0_a8dd_4d8e_b901_cd5c5272cde3</id>
     <datasource></datasource>
     <layername>Annotations</layername>
@@ -168,7 +168,7 @@
     <paintEffect/>
   </main-annotation-layer>
   <projectlayers>
-    <maplayer maxScale="0" refreshOnNotifyMessage="" labelsEnabled="0" hasScaleBasedVisibilityFlag="0" legendPlaceholderImage="" autoRefreshMode="Disabled" simplifyDrawingTol="1" geometry="Point" readOnly="0" simplifyMaxScale="1" simplifyAlgorithm="0" simplifyDrawingHints="0" minScale="100000000" autoRefreshTime="0" type="vector" refreshOnNotifyEnabled="0" symbologyReferenceScale="-1" wkbType="Point" styleCategories="AllStyleCategories" simplifyLocal="1">
+    <maplayer autoRefreshTime="0" simplifyAlgorithm="0" type="vector" simplifyLocal="1" simplifyDrawingTol="1" refreshOnNotifyEnabled="0" autoRefreshMode="Disabled" minScale="100000000" readOnly="0" simplifyDrawingHints="0" simplifyMaxScale="1" legendPlaceholderImage="" refreshOnNotifyMessage="" labelsEnabled="0" wkbType="Point" hasScaleBasedVisibilityFlag="0" styleCategories="AllStyleCategories" geometry="Point" maxScale="0" symbologyReferenceScale="-1">
       <extent>
         <xmin>308900.14754805865231901</xmin>
         <ymin>5976690.42881953343749046</ymin>
@@ -231,7 +231,7 @@
           </spatialrefsys>
         </crs>
         <extent>
-          <spatial miny="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" minx="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" maxz="0" maxy="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" crs="EPSG:3346" maxx="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" minz="0" dimensions="2"/>
+          <spatial crs="EPSG:3346" maxx="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" dimensions="2" minz="0" maxy="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" minx="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" maxz="0" miny="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368"/>
           <temporal>
             <period>
               <start></start>
@@ -255,361 +255,363 @@
         <Searchable>1</Searchable>
         <Private>0</Private>
       </flags>
-      <temporal durationField="fid" endExpression="" fixedDuration="0" endField="" limitMode="0" mode="0" accumulate="0" startField="" durationUnit="min" startExpression="" enabled="0">
+      <temporal durationUnit="min" fixedDuration="0" endExpression="" enabled="0" limitMode="0" mode="0" startField="" endField="" durationField="fid" accumulate="0" startExpression="">
         <fixedRange>
           <start></start>
           <end></end>
         </fixedRange>
       </temporal>
-      <elevation extrusion="0" customToleranceEnabled="0" binding="Centroid" respectLayerSymbol="1" extrusionEnabled="0" showMarkerSymbolInSurfacePlots="0" zoffset="0" zscale="1" type="IndividualFeatures" clamping="Terrain" symbology="Line">
+      <elevation zscale="1" binding="Centroid" extrusionEnabled="0" respectLayerSymbol="1" extrusion="0" showMarkerSymbolInSurfacePlots="0" customToleranceEnabled="0" clamping="Terrain" symbology="Line" type="IndividualFeatures" zoffset="0">
         <data-defined-properties>
           <Option type="Map">
-            <Option name="name" type="QString" value=""/>
+            <Option name="name" value="" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
+            <Option name="type" value="collection" type="QString"/>
           </Option>
         </data-defined-properties>
         <profileLineSymbol>
-          <symbol force_rhr="0" name="" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="line">
+          <symbol name="" clip_to_extent="1" alpha="1" force_rhr="0" type="line" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleLine" id="{3acc8256-edd3-451b-8f91-b9863d52de1b}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{3acc8256-edd3-451b-8f91-b9863d52de1b}" class="SimpleLine" locked="0" pass="0">
               <Option type="Map">
-                <Option name="align_dash_pattern" type="QString" value="0"/>
-                <Option name="capstyle" type="QString" value="square"/>
-                <Option name="customdash" type="QString" value="5;2"/>
-                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="customdash_unit" type="QString" value="MM"/>
-                <Option name="dash_pattern_offset" type="QString" value="0"/>
-                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
-                <Option name="draw_inside_polygon" type="QString" value="0"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="line_color" type="QString" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1"/>
-                <Option name="line_style" type="QString" value="solid"/>
-                <Option name="line_width" type="QString" value="0.6"/>
-                <Option name="line_width_unit" type="QString" value="MM"/>
-                <Option name="offset" type="QString" value="0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="ring_filter" type="QString" value="0"/>
-                <Option name="trim_distance_end" type="QString" value="0"/>
-                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
-                <Option name="trim_distance_start" type="QString" value="0"/>
-                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
-                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
-                <Option name="use_custom_dash" type="QString" value="0"/>
-                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="align_dash_pattern" value="0" type="QString"/>
+                <Option name="capstyle" value="square" type="QString"/>
+                <Option name="customdash" value="5;2" type="QString"/>
+                <Option name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="customdash_unit" value="MM" type="QString"/>
+                <Option name="dash_pattern_offset" value="0" type="QString"/>
+                <Option name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="dash_pattern_offset_unit" value="MM" type="QString"/>
+                <Option name="draw_inside_polygon" value="0" type="QString"/>
+                <Option name="joinstyle" value="bevel" type="QString"/>
+                <Option name="line_color" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1" type="QString"/>
+                <Option name="line_style" value="solid" type="QString"/>
+                <Option name="line_width" value="0.6" type="QString"/>
+                <Option name="line_width_unit" value="MM" type="QString"/>
+                <Option name="offset" value="0" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="ring_filter" value="0" type="QString"/>
+                <Option name="trim_distance_end" value="0" type="QString"/>
+                <Option name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="trim_distance_end_unit" value="MM" type="QString"/>
+                <Option name="trim_distance_start" value="0" type="QString"/>
+                <Option name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="trim_distance_start_unit" value="MM" type="QString"/>
+                <Option name="tweak_dash_pattern_on_corners" value="0" type="QString"/>
+                <Option name="use_custom_dash" value="0" type="QString"/>
+                <Option name="width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
+                  <Option name="name" value="" type="QString"/>
                   <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
         </profileLineSymbol>
         <profileFillSymbol>
-          <symbol force_rhr="0" name="" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="fill">
+          <symbol name="" clip_to_extent="1" alpha="1" force_rhr="0" type="fill" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleFill" id="{78b0d9e7-7e46-41f9-9ea0-86b5f18f0980}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{78b0d9e7-7e46-41f9-9ea0-86b5f18f0980}" class="SimpleFill" locked="0" pass="0">
               <Option type="Map">
-                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="color" type="QString" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="165,81,51,255,rgb:0.6470588,0.3165179,0.2016785,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0.2"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="style" type="QString" value="solid"/>
+                <Option name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="color" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1" type="QString"/>
+                <Option name="joinstyle" value="bevel" type="QString"/>
+                <Option name="offset" value="0,0" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="outline_color" value="165,81,51,255,rgb:0.6470588,0.3165179,0.2016785,1" type="QString"/>
+                <Option name="outline_style" value="solid" type="QString"/>
+                <Option name="outline_width" value="0.2" type="QString"/>
+                <Option name="outline_width_unit" value="MM" type="QString"/>
+                <Option name="style" value="solid" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
+                  <Option name="name" value="" type="QString"/>
                   <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
         </profileFillSymbol>
         <profileMarkerSymbol>
-          <symbol force_rhr="0" name="" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="marker">
+          <symbol name="" clip_to_extent="1" alpha="1" force_rhr="0" type="marker" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleMarker" id="{fb971c3f-0106-4bae-8a46-5291174107af}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{fb971c3f-0106-4bae-8a46-5291174107af}" class="SimpleMarker" locked="0" pass="0">
               <Option type="Map">
-                <Option name="angle" type="QString" value="0"/>
-                <Option name="cap_style" type="QString" value="square"/>
-                <Option name="color" type="QString" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1"/>
-                <Option name="horizontal_anchor_point" type="QString" value="1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="name" type="QString" value="diamond"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="165,81,51,255,rgb:0.6470588,0.3165179,0.2016785,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0.2"/>
-                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="scale_method" type="QString" value="diameter"/>
-                <Option name="size" type="QString" value="3"/>
-                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="size_unit" type="QString" value="MM"/>
-                <Option name="vertical_anchor_point" type="QString" value="1"/>
+                <Option name="angle" value="0" type="QString"/>
+                <Option name="cap_style" value="square" type="QString"/>
+                <Option name="color" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1" type="QString"/>
+                <Option name="horizontal_anchor_point" value="1" type="QString"/>
+                <Option name="joinstyle" value="bevel" type="QString"/>
+                <Option name="name" value="diamond" type="QString"/>
+                <Option name="offset" value="0,0" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="outline_color" value="165,81,51,255,rgb:0.6470588,0.3165179,0.2016785,1" type="QString"/>
+                <Option name="outline_style" value="solid" type="QString"/>
+                <Option name="outline_width" value="0.2" type="QString"/>
+                <Option name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="outline_width_unit" value="MM" type="QString"/>
+                <Option name="scale_method" value="diameter" type="QString"/>
+                <Option name="size" value="3" type="QString"/>
+                <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="size_unit" value="MM" type="QString"/>
+                <Option name="vertical_anchor_point" value="1" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
+                  <Option name="name" value="" type="QString"/>
                   <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
         </profileMarkerSymbol>
       </elevation>
-      <renderer-v2 enableorderby="0" symbollevels="0" attr="fclass" forceraster="0" referencescale="-1" type="categorizedSymbol">
+      <renderer-v2 forceraster="0" symbollevels="0" attr="fclass" enableorderby="0" referencescale="-1" type="categorizedSymbol">
         <categories>
-          <category uuid="{7d63ebf9-b871-4aea-8179-cf83e75091c6}" render="true" label="Stovyklavietės" symbol="0" value="camp_site" type="string"/>
-          <category uuid="{150c97d6-1456-4ed9-b355-08326cd9654e}" render="true" label="Iškylavietės" symbol="1" value="picnic_site" type="string"/>
-          <category uuid="{6b2bb8a1-8e9b-4fc1-9404-901c745541ca}" render="true" label="Regyklos" symbol="2" value="viewpoint" type="string"/>
+          <category value="camp_site" symbol="0" render="true" uuid="{7d63ebf9-b871-4aea-8179-cf83e75091c6}" label="Stovyklavietės" type="string"/>
+          <category value="picnic_site" symbol="1" render="true" uuid="{150c97d6-1456-4ed9-b355-08326cd9654e}" label="Iškylavietės" type="string"/>
+          <category value="viewpoint" symbol="2" render="true" uuid="{6b2bb8a1-8e9b-4fc1-9404-901c745541ca}" label="Apžvalgos aikštelės" type="string"/>
         </categories>
         <symbols>
-          <symbol force_rhr="0" name="0" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="marker">
+          <symbol name="0" clip_to_extent="1" alpha="1" force_rhr="0" type="marker" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleMarker" id="{3c492dc7-405b-48d1-b69e-8da0a99223ed}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{1c24f9a7-3308-41e4-a388-625418218c7e}" class="RasterMarker" locked="0" pass="0">
               <Option type="Map">
-                <Option name="angle" type="QString" value="0"/>
-                <Option name="cap_style" type="QString" value="square"/>
-                <Option name="color" type="QString" value="163,190,161,255,rgb:0.6392157,0.745098,0.6313725,1"/>
-                <Option name="horizontal_anchor_point" type="QString" value="1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="name" type="QString" value="circle"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="85,85,85,255,rgb:0.3333333,0.3333333,0.3333333,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0"/>
-                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="scale_method" type="QString" value="diameter"/>
-                <Option name="size" type="QString" value="1.6"/>
-                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="size_unit" type="QString" value="MM"/>
-                <Option name="vertical_anchor_point" type="QString" value="1"/>
+                <Option name="alpha" value="1" type="QString"/>
+                <Option name="angle" value="0" type="QString"/>
+                <Option name="fixedAspectRatio" value="0" type="QString"/>
+                <Option name="horizontal_anchor_point" value="1" type="QString"/>
+                <Option name="imageFile" value="base64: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" type="QString"/>
+                <Option name="offset" value="0,-1.99999999999999978" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="scale_method" value="diameter" type="QString"/>
+                <Option name="size" value="4" type="QString"/>
+                <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="size_unit" value="MM" type="QString"/>
+                <Option name="vertical_anchor_point" value="0" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
-                  <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="name" value="" type="QString"/>
+                  <Option name="properties" type="Map">
+                    <Option name="offset" type="Map">
+                      <Option name="active" value="true" type="bool"/>
+                      <Option name="expression" value="'0'|| ',' || tostring(-0.5*(CASE&#xd;&#xa;    WHEN @map_scale >= 1000000 THEN 3&#xd;&#xa;    WHEN @map_scale >= 250000 THEN 4&#xd;&#xa;    WHEN @map_scale >= 75000 THEN 5&#xd;&#xa;    ELSE 6&#xd;&#xa;END))" type="QString"/>
+                      <Option name="type" value="3" type="int"/>
+                    </Option>
+                    <Option name="size" type="Map">
+                      <Option name="active" value="true" type="bool"/>
+                      <Option name="expression" value="CASE&#xd;&#xa;    WHEN @map_scale >= 1000000 THEN 3&#xd;&#xa;    WHEN @map_scale >= 250000 THEN 4&#xd;&#xa;    WHEN @map_scale >= 75000 THEN 5&#xd;&#xa;    ELSE 6&#xd;&#xa;END" type="QString"/>
+                      <Option name="type" value="3" type="int"/>
+                    </Option>
+                  </Option>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
-          <symbol force_rhr="0" name="1" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="marker">
+          <symbol name="1" clip_to_extent="1" alpha="1" force_rhr="0" type="marker" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleMarker" id="{3c492dc7-405b-48d1-b69e-8da0a99223ed}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{cedd3205-854f-44fb-874d-755cee93c3d2}" class="RasterMarker" locked="0" pass="0">
               <Option type="Map">
-                <Option name="angle" type="QString" value="0"/>
-                <Option name="cap_style" type="QString" value="square"/>
-                <Option name="color" type="QString" value="221,174,150,255,rgb:0.8666667,0.6823529,0.5882353,1"/>
-                <Option name="horizontal_anchor_point" type="QString" value="1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="name" type="QString" value="circle"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="85,85,85,255,rgb:0.3333333,0.3333333,0.3333333,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0"/>
-                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="scale_method" type="QString" value="diameter"/>
-                <Option name="size" type="QString" value="1.6"/>
-                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="size_unit" type="QString" value="MM"/>
-                <Option name="vertical_anchor_point" type="QString" value="1"/>
+                <Option name="alpha" value="1" type="QString"/>
+                <Option name="angle" value="0" type="QString"/>
+                <Option name="fixedAspectRatio" value="0" type="QString"/>
+                <Option name="horizontal_anchor_point" value="1" type="QString"/>
+                <Option name="imageFile" value="base64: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" type="QString"/>
+                <Option name="offset" value="0,-0.00000000000000006" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="scale_method" value="diameter" type="QString"/>
+                <Option name="size" value="4" type="QString"/>
+                <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="size_unit" value="MM" type="QString"/>
+                <Option name="vertical_anchor_point" value="1" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
-                  <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="name" value="" type="QString"/>
+                  <Option name="properties" type="Map">
+                    <Option name="size" type="Map">
+                      <Option name="active" value="true" type="bool"/>
+                      <Option name="expression" value="CASE&#xd;&#xa;    WHEN @map_scale >= 1000000 THEN 3&#xd;&#xa;    WHEN @map_scale >= 250000 THEN 4&#xd;&#xa;    WHEN @map_scale >= 75000 THEN 5&#xd;&#xa;    ELSE 6&#xd;&#xa;END" type="QString"/>
+                      <Option name="type" value="3" type="int"/>
+                    </Option>
+                  </Option>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
-          <symbol force_rhr="0" name="2" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="marker">
+          <symbol name="2" clip_to_extent="1" alpha="1" force_rhr="0" type="marker" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleMarker" id="{b4b5153a-7e18-4bb3-988a-2ccd304abd19}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{cc902887-95e6-4f0a-a114-7144e71f9d18}" class="RasterMarker" locked="0" pass="0">
               <Option type="Map">
-                <Option name="angle" type="QString" value="0"/>
-                <Option name="cap_style" type="QString" value="square"/>
-                <Option name="color" type="QString" value="170,163,196,255,rgb:0.6666667,0.6392157,0.7686275,1"/>
-                <Option name="horizontal_anchor_point" type="QString" value="1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="name" type="QString" value="circle"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="85,85,85,255,rgb:0.3333333,0.3333333,0.3333333,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0"/>
-                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="scale_method" type="QString" value="diameter"/>
-                <Option name="size" type="QString" value="1.6"/>
-                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="size_unit" type="QString" value="MM"/>
-                <Option name="vertical_anchor_point" type="QString" value="1"/>
+                <Option name="alpha" value="1" type="QString"/>
+                <Option name="angle" value="0" type="QString"/>
+                <Option name="fixedAspectRatio" value="0" type="QString"/>
+                <Option name="horizontal_anchor_point" value="1" type="QString"/>
+                <Option name="imageFile" value="base64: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" type="QString"/>
+                <Option name="offset" value="0,0" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="scale_method" value="diameter" type="QString"/>
+                <Option name="size" value="4" type="QString"/>
+                <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="size_unit" value="MM" type="QString"/>
+                <Option name="vertical_anchor_point" value="1" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
-                  <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="name" value="" type="QString"/>
+                  <Option name="properties" type="Map">
+                    <Option name="size" type="Map">
+                      <Option name="active" value="true" type="bool"/>
+                      <Option name="expression" value="CASE&#xd;&#xa;    WHEN @map_scale >= 1000000 THEN 3&#xd;&#xa;    WHEN @map_scale >= 250000 THEN 4&#xd;&#xa;    WHEN @map_scale >= 75000 THEN 5&#xd;&#xa;    ELSE 6&#xd;&#xa;END" type="QString"/>
+                      <Option name="type" value="3" type="int"/>
+                    </Option>
+                  </Option>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
         </symbols>
         <source-symbol>
-          <symbol force_rhr="0" name="0" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="marker">
+          <symbol name="0" clip_to_extent="1" alpha="1" force_rhr="0" type="marker" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleMarker" id="{0df55d65-1f32-4959-bf45-c111d53ea7a9}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{0df55d65-1f32-4959-bf45-c111d53ea7a9}" class="SimpleMarker" locked="0" pass="0">
               <Option type="Map">
-                <Option name="angle" type="QString" value="0"/>
-                <Option name="cap_style" type="QString" value="square"/>
-                <Option name="color" type="QString" value="152,125,183,255,rgb:0.5960784,0.4901961,0.7176471,1"/>
-                <Option name="horizontal_anchor_point" type="QString" value="1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="name" type="QString" value="circle"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0"/>
-                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="scale_method" type="QString" value="diameter"/>
-                <Option name="size" type="QString" value="2"/>
-                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="size_unit" type="QString" value="MM"/>
-                <Option name="vertical_anchor_point" type="QString" value="1"/>
+                <Option name="angle" value="0" type="QString"/>
+                <Option name="cap_style" value="square" type="QString"/>
+                <Option name="color" value="152,125,183,255,rgb:0.5960784,0.4901961,0.7176471,1" type="QString"/>
+                <Option name="horizontal_anchor_point" value="1" type="QString"/>
+                <Option name="joinstyle" value="bevel" type="QString"/>
+                <Option name="name" value="circle" type="QString"/>
+                <Option name="offset" value="0,0" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="outline_color" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString"/>
+                <Option name="outline_style" value="solid" type="QString"/>
+                <Option name="outline_width" value="0" type="QString"/>
+                <Option name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="outline_width_unit" value="MM" type="QString"/>
+                <Option name="scale_method" value="diameter" type="QString"/>
+                <Option name="size" value="2" type="QString"/>
+                <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="size_unit" value="MM" type="QString"/>
+                <Option name="vertical_anchor_point" value="1" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
+                  <Option name="name" value="" type="QString"/>
                   <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
           </symbol>
         </source-symbol>
-        <colorramp name="[source]" type="randomcolors">
-          <Option/>
-        </colorramp>
         <rotation/>
         <sizescale/>
         <data-defined-properties>
           <Option type="Map">
-            <Option name="name" type="QString" value=""/>
+            <Option name="name" value="" type="QString"/>
             <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
+            <Option name="type" value="collection" type="QString"/>
           </Option>
         </data-defined-properties>
       </renderer-v2>
       <selection mode="Default">
         <selectionColor invalid="1"/>
         <selectionSymbol>
-          <symbol force_rhr="0" name="" frame_rate="10" clip_to_extent="1" alpha="1" is_animated="0" type="marker">
+          <symbol name="" clip_to_extent="1" alpha="1" force_rhr="0" type="marker" is_animated="0" frame_rate="10">
             <data_defined_properties>
               <Option type="Map">
-                <Option name="name" type="QString" value=""/>
+                <Option name="name" value="" type="QString"/>
                 <Option name="properties"/>
-                <Option name="type" type="QString" value="collection"/>
+                <Option name="type" value="collection" type="QString"/>
               </Option>
             </data_defined_properties>
-            <layer class="SimpleMarker" id="{344d2ffd-6b65-4790-8f1a-9f6f9fed1116}" locked="0" pass="0" enabled="1">
+            <layer enabled="1" id="{344d2ffd-6b65-4790-8f1a-9f6f9fed1116}" class="SimpleMarker" locked="0" pass="0">
               <Option type="Map">
-                <Option name="angle" type="QString" value="0"/>
-                <Option name="cap_style" type="QString" value="square"/>
-                <Option name="color" type="QString" value="255,0,0,255,rgb:1,0,0,1"/>
-                <Option name="horizontal_anchor_point" type="QString" value="1"/>
-                <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="name" type="QString" value="circle"/>
-                <Option name="offset" type="QString" value="0,0"/>
-                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="offset_unit" type="QString" value="MM"/>
-                <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
-                <Option name="outline_style" type="QString" value="solid"/>
-                <Option name="outline_width" type="QString" value="0"/>
-                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="outline_width_unit" type="QString" value="MM"/>
-                <Option name="scale_method" type="QString" value="diameter"/>
-                <Option name="size" type="QString" value="2"/>
-                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-                <Option name="size_unit" type="QString" value="MM"/>
-                <Option name="vertical_anchor_point" type="QString" value="1"/>
+                <Option name="angle" value="0" type="QString"/>
+                <Option name="cap_style" value="square" type="QString"/>
+                <Option name="color" value="255,0,0,255,rgb:1,0,0,1" type="QString"/>
+                <Option name="horizontal_anchor_point" value="1" type="QString"/>
+                <Option name="joinstyle" value="bevel" type="QString"/>
+                <Option name="name" value="circle" type="QString"/>
+                <Option name="offset" value="0,0" type="QString"/>
+                <Option name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="offset_unit" value="MM" type="QString"/>
+                <Option name="outline_color" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1" type="QString"/>
+                <Option name="outline_style" value="solid" type="QString"/>
+                <Option name="outline_width" value="0" type="QString"/>
+                <Option name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="outline_width_unit" value="MM" type="QString"/>
+                <Option name="scale_method" value="diameter" type="QString"/>
+                <Option name="size" value="2" type="QString"/>
+                <Option name="size_map_unit_scale" value="3x:0,0,0,0,0,0" type="QString"/>
+                <Option name="size_unit" value="MM" type="QString"/>
+                <Option name="vertical_anchor_point" value="1" type="QString"/>
               </Option>
               <data_defined_properties>
                 <Option type="Map">
-                  <Option name="name" type="QString" value=""/>
+                  <Option name="name" value="" type="QString"/>
                   <Option name="properties"/>
-                  <Option name="type" type="QString" value="collection"/>
+                  <Option name="type" value="collection" type="QString"/>
                 </Option>
               </data_defined_properties>
             </layer>
@@ -618,7 +620,7 @@
       </selection>
       <customproperties>
         <Option type="Map">
-          <Option name="embeddedWidgets/count" type="int" value="0"/>
+          <Option name="embeddedWidgets/count" value="0" type="int"/>
           <Option name="variableNames"/>
           <Option name="variableValues"/>
         </Option>
@@ -626,7 +628,7 @@
       <blendMode>0</blendMode>
       <featureBlendMode>0</featureBlendMode>
       <layerOpacity>1</layerOpacity>
-      <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
         <activeChecks/>
         <checkConfiguration/>
       </geometryOptions>
@@ -638,8 +640,8 @@
           <editWidget type="TextEdit">
             <config>
               <Option type="Map">
-                <Option name="IsMultiline" type="bool" value="false"/>
-                <Option name="UseHtml" type="bool" value="false"/>
+                <Option name="IsMultiline" value="false" type="bool"/>
+                <Option name="UseHtml" value="false" type="bool"/>
               </Option>
             </config>
           </editWidget>
@@ -655,12 +657,12 @@
           <editWidget type="Range">
             <config>
               <Option type="Map">
-                <Option name="AllowNull" type="bool" value="true"/>
-                <Option name="Max" type="int" value="2147483647"/>
-                <Option name="Min" type="int" value="-2147483648"/>
-                <Option name="Precision" type="int" value="0"/>
-                <Option name="Step" type="int" value="1"/>
-                <Option name="Style" type="QString" value="SpinBox"/>
+                <Option name="AllowNull" value="true" type="bool"/>
+                <Option name="Max" value="2147483647" type="int"/>
+                <Option name="Min" value="-2147483648" type="int"/>
+                <Option name="Precision" value="0" type="int"/>
+                <Option name="Step" value="1" type="int"/>
+                <Option name="Style" value="SpinBox" type="QString"/>
               </Option>
             </config>
           </editWidget>
@@ -671,13 +673,13 @@
               <Option type="Map">
                 <Option name="map" type="List">
                   <Option type="Map">
-                    <Option name="Stovyklavietė" type="QString" value="camp_site"/>
+                    <Option name="Stovyklavietė" value="camp_site" type="QString"/>
                   </Option>
                   <Option type="Map">
-                    <Option name="Iškylavietė" type="QString" value="picnic_site"/>
+                    <Option name="Iškylavietė" value="picnic_site" type="QString"/>
                   </Option>
                   <Option type="Map">
-                    <Option name="apžvalgos aikštelė" type="QString" value="viewpoint"/>
+                    <Option name="apžvalgos aikštelė" value="viewpoint" type="QString"/>
                   </Option>
                 </Option>
               </Option>
@@ -688,8 +690,8 @@
           <editWidget type="TextEdit">
             <config>
               <Option type="Map">
-                <Option name="IsMultiline" type="bool" value="false"/>
-                <Option name="UseHtml" type="bool" value="false"/>
+                <Option name="IsMultiline" value="false" type="bool"/>
+                <Option name="UseHtml" value="false" type="bool"/>
               </Option>
             </config>
           </editWidget>
@@ -703,37 +705,37 @@
         <alias name="Pavadinimas" index="4" field="name"/>
       </aliases>
       <splitPolicies>
-        <policy policy="DefaultValue" field="fid"/>
-        <policy policy="DefaultValue" field="code"/>
-        <policy policy="DefaultValue" field="fclass"/>
-        <policy policy="DefaultValue" field="name"/>
+        <policy field="fid" policy="DefaultValue"/>
+        <policy field="code" policy="DefaultValue"/>
+        <policy field="fclass" policy="DefaultValue"/>
+        <policy field="name" policy="DefaultValue"/>
       </splitPolicies>
       <defaults>
-        <default expression="" applyOnUpdate="0" field="fid"/>
-        <default expression="" applyOnUpdate="0" field="osm_id"/>
-        <default expression="" applyOnUpdate="0" field="code"/>
-        <default expression="" applyOnUpdate="0" field="fclass"/>
-        <default expression="" applyOnUpdate="0" field="name"/>
+        <default expression="" field="fid" applyOnUpdate="0"/>
+        <default expression="" field="osm_id" applyOnUpdate="0"/>
+        <default expression="" field="code" applyOnUpdate="0"/>
+        <default expression="" field="fclass" applyOnUpdate="0"/>
+        <default expression="" field="name" applyOnUpdate="0"/>
       </defaults>
       <constraints>
-        <constraint exp_strength="0" unique_strength="1" notnull_strength="1" constraints="3" field="fid"/>
-        <constraint exp_strength="0" unique_strength="0" notnull_strength="0" constraints="0" field="osm_id"/>
-        <constraint exp_strength="0" unique_strength="0" notnull_strength="0" constraints="0" field="code"/>
-        <constraint exp_strength="0" unique_strength="0" notnull_strength="0" constraints="0" field="fclass"/>
-        <constraint exp_strength="0" unique_strength="0" notnull_strength="0" constraints="0" field="name"/>
+        <constraint constraints="3" field="fid" notnull_strength="1" exp_strength="0" unique_strength="1"/>
+        <constraint constraints="0" field="osm_id" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+        <constraint constraints="0" field="code" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+        <constraint constraints="0" field="fclass" notnull_strength="0" exp_strength="0" unique_strength="0"/>
+        <constraint constraints="0" field="name" notnull_strength="0" exp_strength="0" unique_strength="0"/>
       </constraints>
       <constraintExpressions>
-        <constraint desc="" exp="" field="fid"/>
-        <constraint desc="" exp="" field="osm_id"/>
-        <constraint desc="" exp="" field="code"/>
-        <constraint desc="" exp="" field="fclass"/>
-        <constraint desc="" exp="" field="name"/>
+        <constraint field="fid" exp="" desc=""/>
+        <constraint field="osm_id" exp="" desc=""/>
+        <constraint field="code" exp="" desc=""/>
+        <constraint field="fclass" exp="" desc=""/>
+        <constraint field="name" exp="" desc=""/>
       </constraintExpressions>
       <expressionfields/>
       <attributeactions>
-        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas"/>
       </attributeactions>
-      <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
+      <attributetableconfig sortExpression="" sortOrder="0" actionWidgetStyle="dropDown">
         <columns>
           <column name="fid" hidden="0" width="-1" type="field"/>
           <column name="osm_id" hidden="0" width="-1" type="field"/>
@@ -772,26 +774,26 @@ def my_form_open(dialog, layer, feature):
       <featformsuppress>0</featformsuppress>
       <editorlayout>tablayout</editorlayout>
       <attributeEditorForm>
-        <labelStyle overrideLabelColor="0" overrideLabelFont="0" labelColor="">
-          <labelFont underline="0" bold="0" strikethrough="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" italic="0" style=""/>
+        <labelStyle overrideLabelFont="0" overrideLabelColor="0" labelColor="">
+          <labelFont strikethrough="0" style="" bold="0" italic="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" underline="0"/>
         </labelStyle>
-        <attributeEditorField name="name" index="4" horizontalStretch="0" verticalStretch="0" showLabel="1">
-          <labelStyle overrideLabelColor="0" overrideLabelFont="0" labelColor="">
-            <labelFont underline="0" bold="0" strikethrough="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" italic="0" style=""/>
+        <attributeEditorField name="name" verticalStretch="0" index="4" horizontalStretch="0" showLabel="1">
+          <labelStyle overrideLabelFont="0" overrideLabelColor="0" labelColor="">
+            <labelFont strikethrough="0" style="" bold="0" italic="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" underline="0"/>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField name="fclass" index="3" horizontalStretch="0" verticalStretch="0" showLabel="1">
-          <labelStyle overrideLabelColor="0" overrideLabelFont="0" labelColor="">
-            <labelFont underline="0" bold="0" strikethrough="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" italic="0" style=""/>
+        <attributeEditorField name="fclass" verticalStretch="0" index="3" horizontalStretch="0" showLabel="1">
+          <labelStyle overrideLabelFont="0" overrideLabelColor="0" labelColor="">
+            <labelFont strikethrough="0" style="" bold="0" italic="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" underline="0"/>
           </labelStyle>
         </attributeEditorField>
       </attributeEditorForm>
       <editable>
-        <field editable="1" name="code"/>
-        <field editable="1" name="fclass"/>
-        <field editable="1" name="fid"/>
-        <field editable="1" name="name"/>
-        <field editable="1" name="osm_id"/>
+        <field name="code" editable="1"/>
+        <field name="fclass" editable="1"/>
+        <field name="fid" editable="1"/>
+        <field name="name" editable="1"/>
+        <field name="osm_id" editable="1"/>
       </editable>
       <labelOnTop>
         <field name="code" labelOnTop="0"/>
@@ -947,9 +949,9 @@ def my_form_open(dialog, layer, feature):
   </properties>
   <dataDefinedServerProperties>
     <Option type="Map">
-      <Option name="name" type="QString" value=""/>
+      <Option name="name" value="" type="QString"/>
       <Option name="properties"/>
-      <Option name="type" type="QString" value="collection"/>
+      <Option name="type" value="collection" type="QString"/>
     </Option>
   </dataDefinedServerProperties>
   <visibility-presets/>
@@ -972,7 +974,7 @@ def my_form_open(dialog, layer, feature):
     </contact>
     <links/>
     <dates>
-      <date type="Created" value="2026-12-16T22:49:43"/>
+      <date value="2026-12-16T22:49:43" type="Created"/>
     </dates>
     <author>Monika Šapalaite</author>
     <creation>2026-12-16T22:49:43</creation>
@@ -984,7 +986,7 @@ def my_form_open(dialog, layer, feature):
   <Sensors/>
   <ProjectViewSettings UseProjectScales="0" rotation="0">
     <Scales/>
-    <DefaultViewExtent xmin="347191.67177384870592505" xmax="728065.6013350113062188" ymax="6400203.01072775945067406" ymin="5879152.71968161687254906">
+    <DefaultViewExtent xmax="668318.95760975289158523" xmin="316313.95987249258905649" ymin="6021168.0279229823499918" ymax="6281693.1734307948499918">
       <spatialrefsys nativeFormat="Wkt">
         <wkt>PROJCRS["ETRS89-LTU [LKS94] / Lithuania TM",BASEGEOGCRS["ETRS89-LTU [LKS94]",DATUM["Lithuania 1994 (ETRS89)",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]],ANCHOREPOCH[2003.75]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4669]],CONVERSION["Lithuania 1994",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",24,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9998,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (X)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (Y)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Lithuania - onshore and offshore."],BBOX[53.89,19.02,56.45,26.82]],ID["EPSG",3346]]</wkt>
         <proj4>+proj=tmerc +lat_0=0 +lon_0=24 +k=0.9998 +x_0=500000 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
@@ -998,40 +1000,40 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </DefaultViewExtent>
   </ProjectViewSettings>
-  <ProjectStyleSettings iccProfileId="attachment:///" DefaultSymbolOpacity="1" projectStyleId="attachment:///XDoHiJ_styles.db" colorModel="Rgb" RandomizeDefaultSymbolColor="1">
+  <ProjectStyleSettings colorModel="Rgb" RandomizeDefaultSymbolColor="1" projectStyleId="attachment:///XDoHiJ_styles.db" iccProfileId="attachment:///QGIS3-lCuTuE" DefaultSymbolOpacity="1">
     <databases/>
   </ProjectStyleSettings>
-  <ProjectTimeSettings totalMovieFrames="100" frameRate="1" timeStepUnit="h" timeStep="1" cumulativeTemporalRange="0"/>
+  <ProjectTimeSettings frameRate="1" cumulativeTemporalRange="0" totalMovieFrames="100" timeStep="1" timeStepUnit="h"/>
   <ElevationProperties FilterInvertSlider="0">
     <terrainProvider type="flat">
-      <TerrainProvider offset="0" scale="1"/>
+      <TerrainProvider scale="1" offset="0"/>
     </terrainProvider>
   </ElevationProperties>
-  <ProjectDisplaySettings CoordinateAxisOrder="Default" CoordinateType="MapCrs">
+  <ProjectDisplaySettings CoordinateType="MapCrs" CoordinateAxisOrder="Default">
     <BearingFormat id="bearing">
       <Option type="Map">
         <Option name="decimal_separator" type="invalid"/>
-        <Option name="decimals" type="int" value="6"/>
-        <Option name="direction_format" type="int" value="0"/>
-        <Option name="rounding_type" type="int" value="0"/>
-        <Option name="show_plus" type="bool" value="false"/>
-        <Option name="show_thousand_separator" type="bool" value="true"/>
-        <Option name="show_trailing_zeros" type="bool" value="false"/>
+        <Option name="decimals" value="6" type="int"/>
+        <Option name="direction_format" value="0" type="int"/>
+        <Option name="rounding_type" value="0" type="int"/>
+        <Option name="show_plus" value="false" type="bool"/>
+        <Option name="show_thousand_separator" value="true" type="bool"/>
+        <Option name="show_trailing_zeros" value="false" type="bool"/>
         <Option name="thousand_separator" type="invalid"/>
       </Option>
     </BearingFormat>
     <GeographicCoordinateFormat id="geographiccoordinate">
       <Option type="Map">
-        <Option name="angle_format" type="QString" value="DecimalDegrees"/>
+        <Option name="angle_format" value="DecimalDegrees" type="QString"/>
         <Option name="decimal_separator" type="invalid"/>
-        <Option name="decimals" type="int" value="6"/>
-        <Option name="rounding_type" type="int" value="0"/>
-        <Option name="show_leading_degree_zeros" type="bool" value="false"/>
-        <Option name="show_leading_zeros" type="bool" value="false"/>
-        <Option name="show_plus" type="bool" value="false"/>
-        <Option name="show_suffix" type="bool" value="false"/>
-        <Option name="show_thousand_separator" type="bool" value="true"/>
-        <Option name="show_trailing_zeros" type="bool" value="false"/>
+        <Option name="decimals" value="6" type="int"/>
+        <Option name="rounding_type" value="0" type="int"/>
+        <Option name="show_leading_degree_zeros" value="false" type="bool"/>
+        <Option name="show_leading_zeros" value="false" type="bool"/>
+        <Option name="show_plus" value="false" type="bool"/>
+        <Option name="show_suffix" value="false" type="bool"/>
+        <Option name="show_thousand_separator" value="true" type="bool"/>
+        <Option name="show_trailing_zeros" value="false" type="bool"/>
         <Option name="thousand_separator" type="invalid"/>
       </Option>
     </GeographicCoordinateFormat>
@@ -1049,7 +1051,7 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </CoordinateCustomCrs>
   </ProjectDisplaySettings>
-  <ProjectGpsSettings autoAddTrackVertices="0" destinationLayer="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" destinationLayerSource="service='qgis_server_docker' key='fid' srid=3346 type=Point checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;rekreaciniai_objektai&quot; (geom)" destinationFollowsActiveLayer="1" destinationLayerName="rekreaciniai_objektai" destinationLayerProvider="postgres" autoCommitFeatures="0">
+  <ProjectGpsSettings autoAddTrackVertices="0" destinationLayer="rekreaciniai_objektai_d06e216a_b057_4d57_9e2a_c4ea0e10ea03" destinationLayerName="rekreaciniai_objektai" destinationLayerSource="service='qgis_server_docker' key='fid' srid=3346 type=Point checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;rekreaciniai_objektai&quot; (geom)" destinationLayerProvider="postgres" autoCommitFeatures="0" destinationFollowsActiveLayer="1">
     <timeStampFields/>
   </ProjectGpsSettings>
 </qgis>
